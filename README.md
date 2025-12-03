@@ -1,4 +1,3 @@
-
 # Heart Disease Prediction API – Proyecto Final
 
 Este proyecto implementa un modelo de **Machine Learning supervisado** para predecir riesgo de enfermedad cardíaca, usando el dataset de Kaggle:
@@ -74,15 +73,18 @@ python app.py
 
 ## 📌 Deploy recomendado
 
-### Render  
+### Render
+
 https://render.com/
 
 Start command:
+
 ```
 gunicorn app:app
 ```
 
 ---
 
-## 👤 Autor  
-Proyecto realizado por **Richard**
+## 👤 Autor
+
+Proyecto realizado por **Daniel Huasace Melgar**
