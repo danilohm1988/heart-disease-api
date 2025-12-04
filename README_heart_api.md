@@ -1,4 +1,3 @@
-
 # Heart Disease Prediction API – Backend Flask
 
 Este repositorio contiene el **backend en Flask** para exponer como API el modelo entrenado de predicción de enfermedad cardíaca.
@@ -36,7 +35,6 @@ pip install -r requirements.txt
 ```
 
 3. Asegurarse de que `heart_model.pkl` esté en la misma carpeta que `app.py`.
-
 4. Ejecutar la aplicación:
 
 ```bash
@@ -146,4 +144,4 @@ Entonces podrás hacer:
 
 ## 👤 Autor
 
-Proyecto desarrollado por **Richard** como parte de un trabajo práctico de Machine Learning con despliegue de modelo en producción.
+Proyecto desarrollado por **Daniel Huasace** como parte de un trabajo práctico de Machine Learning con despliegue de modelo en producción.
